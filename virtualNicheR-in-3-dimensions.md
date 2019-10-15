@@ -88,4 +88,13 @@ text3d(x = 0, y = yMax, z = 0, "y", adj = c(0.5,1), col="black", family="sans", 
 text3d(x = 0, y = 0, z = zMax, "z", adj = c(0.5,-1), col="black", family="sans",  cex=1.5)
 
 # --------------------------------------------------------------
+
+# Create a movie
+dir.create("movie")
+movie3d(spin3d(axis = c(0, 1, 0), rpm=10), duration = 6,
+        dir = "movie")
+rgl.close()
+
+# --------------------------------------------------------------
+# --------------------------------------------------------------
 ```
