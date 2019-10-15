@@ -5,10 +5,13 @@ To give an example of how things work in 3-dimensions consider the following exa
 ``` r
 # --------------------------------------------------------------
 
-library(virtualNicheR)
-library(rgl)
-library(misc3d)
-library(magick)
+# R version 3.5.3 (2019-03-11) -- "Great Truth"
+# Platform: x86_64-w64-mingw32/x64 (64-bit)
+
+library(virtualNicheR) # version 1.0
+library(rgl) # version 0.100.30
+library(misc3d) # version 0.8-4
+library(magick) # version 2.2
 
 # --------------------------------------------------------------
 
