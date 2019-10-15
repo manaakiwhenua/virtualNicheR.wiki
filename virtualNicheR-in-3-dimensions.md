@@ -97,3 +97,4 @@ rgl.close()
 
 # --------------------------------------------------------------
 ```
+![Three dimensional virtualNicheR example](https://github.com/manaakiwhenua/virtualNicheR/blob/master/wiki/virtualNicheR-in-3-dimensions/movie/movie.gif)
