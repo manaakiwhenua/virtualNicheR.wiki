@@ -98,3 +98,7 @@ rgl.close()
 # --------------------------------------------------------------
 ```
 ![Three dimensional virtualNicheR example](https://github.com/manaakiwhenua/virtualNicheR/blob/master/wiki/virtualNicheR-in-3-dimensions/movie/movie.gif)
+
+The green and grey ellipsoids show the fundamental niches (λ<sub>*F*</sub> >= 1) for species 1 and 2 respectively, and the orange and yellow shapes show the realised niches (λ<sub>*R*</sub> >= 1) for species 1 and 2 respectively.
+
+You can see that there is some slight overlap between the fundamental niches, and that due to the interactions species 1's realised niche (orange) actually extends out of its fundamental niche (green) due to the positive interactions with species 2.  Conversely, species 2's realised niche (yellow) is actually smaller than its fundamental niche (grey) due to the negative interactions with species 1.
