@@ -1,4 +1,6 @@
-`virtualNicheR` was published with examples in 2-dimensions just for ease of plotting, but `virtualNicheR` should happily work in _n_-dimensions.
+`virtualNicheR` was published with examples in 2-dimensions just for ease of visualisation, but `virtualNicheR` should happily work in _n_-dimensions.
+
+All that someone needs to do is to define the species with an _n_-length means vector and an _n_ × _n_ covariance matrix  - the challenge after that is then trying to visualise the niches!
 
 To give an example of how things work in 3-dimensions consider the following example:
 
